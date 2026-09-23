@@ -92,7 +92,7 @@ Software Developer Intern @ DvijSoftware Private Limited          Apr 2025 – J
 
 <p align="center">
   <img src="./profile/stats.svg" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vinayak2191&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vinayak-parihar&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165"/>
 </p>
 
 <p align="center">
